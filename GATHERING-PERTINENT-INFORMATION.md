@@ -43,11 +43,11 @@ Mechanical clocks can be made of a variety of materials including brass, steel, 
 | 8 | Cannon Pinion | a gear that connects the hour, minute, and second hands to the clock's timekeeping mechanism. |https://www.youtube.com/watch?v=Aa1IoYkLqfc|![f](https://user-images.githubusercontent.com/130580195/232892028-0f68262c-6a8d-49cc-bac3-b1aab25797ca.jpg)|
 | 9 | Ratchet Wheel | a toothed wheel that interacts with the click to regulate the winding of the main spring. |||
 | 10 | Arbor |  a shaft that supports various gears and mechanisms within the clock. |||
-| 12 | Barrel | a cylinder that holds the main spring. |||
-| 13 | Great Wheel | the largest gear in the clock's mechanism, which interacts with the escapement and helps regulate the clock's timekeeping. |||
-| 14 | Strike Train | a set of mechanisms that trigger the clock to strike at certain intervals, indicating the time to the listener. |||
-| 15 | Hour Hand | a hand that indicates the hours on the clock's face. |||
-| 16 | Verge | A mechanism that controls the rate at which the clock's gears turn by alternately locking and unlocking the escapement wheel. |||
+| 11 | Barrel | a cylinder that holds the main spring. |||
+| 12 | Great Wheel | the largest gear in the clock's mechanism, which interacts with the escapement and helps regulate the clock's timekeeping. |||
+| 13 | Strike Train | a set of mechanisms that trigger the clock to strike at certain intervals, indicating the time to the listener. |||
+| 14 | Hour Hand | a hand that indicates the hours on the clock's face. |||
+| 15 | Verge | A mechanism that controls the rate at which the clock's gears turn by alternately locking and unlocking the escapement wheel. |||
 
 
 
