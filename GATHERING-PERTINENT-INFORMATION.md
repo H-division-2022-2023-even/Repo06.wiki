@@ -41,16 +41,13 @@ Mechanical clocks can be made of a variety of materials including brass, steel, 
 | 6 | Dial | the clock's face that displays the time. | https://en.wikipedia.org/wiki/Clock_face |![d](https://user-images.githubusercontent.com/130580195/232889002-1f817c95-4f9b-4e32-a2c4-98f304c28010.png)| 
 | 7 | Minute Hand | a hand that indicates the minutes on the clock's face. |https://www.splashlearn.com/math-vocabulary/time/minute-hand|![n](https://user-images.githubusercontent.com/130580195/232889504-941984d6-9d32-4c67-a724-8246a473a28f.jpg)| 
 | 8 | Cannon Pinion | a gear that connects the hour, minute, and second hands to the clock's timekeeping mechanism. |https://www.youtube.com/watch?v=Aa1IoYkLqfc|![f](https://user-images.githubusercontent.com/130580195/232892028-0f68262c-6a8d-49cc-bac3-b1aab25797ca.jpg)|
-| 12 | Winding Arbor | a shaft used to wind the clock's main spring. |||
-| 13 | Click | a device that prevents the main spring from unwinding too quickly. |||
-| 14 | Ratchet Wheel | a toothed wheel that interacts with the click to regulate the winding of the main spring. |||
-| 15 | Arbor |  a shaft that supports various gears and mechanisms within the clock. |||
-| 16 | Fusee | a cone-shaped pulley that helps regulate the release of energy from the main spring. |||
-| 17 | Barrel | a cylinder that holds the main spring. |||
-| 18 | Great Wheel | the largest gear in the clock's mechanism, which interacts with the escapement and helps regulate the clock's timekeeping. |||
-| 19 | Strike Train | a set of mechanisms that trigger the clock to strike at certain intervals, indicating the time to the listener. |||
-| 20 | Hour Hand | a hand that indicates the hours on the clock's face. |||
-| 21 | Verge | A mechanism that controls the rate at which the clock's gears turn by alternately locking and unlocking the escapement wheel. |||
+| 9 | Ratchet Wheel | a toothed wheel that interacts with the click to regulate the winding of the main spring. |||
+| 10 | Arbor |  a shaft that supports various gears and mechanisms within the clock. |||
+| 12 | Barrel | a cylinder that holds the main spring. |||
+| 13 | Great Wheel | the largest gear in the clock's mechanism, which interacts with the escapement and helps regulate the clock's timekeeping. |||
+| 14 | Strike Train | a set of mechanisms that trigger the clock to strike at certain intervals, indicating the time to the listener. |||
+| 15 | Hour Hand | a hand that indicates the hours on the clock's face. |||
+| 16 | Verge | A mechanism that controls the rate at which the clock's gears turn by alternately locking and unlocking the escapement wheel. |||
 
 
 
