@@ -1,1 +1,17 @@
-                                                                                                                                                                                                                                                                                                                                                                                                                        A company in Hubli needs analogue clock which shows 12 hr format time and date. It must also provide alarm sound after every hour or predefines intervals. It should be aesthetically pleasing  stand by clock which is not weighing more than 2kgs and fit in the area of 12*12 inches. it should not cost more than 5k. 
+                                                                                                                                                                                                                                                                                                                                                                                                                        A company in Hubli needs analogue clock which shows 12 hr format time and date. It must also provide alarm sound after every hour or predefines intervals. It should be aesthetically pleasing  stand by clock which is not weighing more than 2kgs and fit in the area of 12*12 inches. it should not cost more than 5k.
+	|SR.NO|Questions	|Answers	|Objective	|Function	|Constraint|
+|1|What is the purpose of the electro-mechanical clock?|	Office purpose| ✓|   |  |		
+|2|Do you have a specific budget for the project?|	less than 5k|  |   |✓|
+|3|What are the key features you want the clock to have?|	It should produce alarm sound after every hour.|  |✓|  |	
+|4|	What type of display do you want the clock to have?|	Analog odometer|✓|  | |		
+|5|	What kind of style or design do have in mind for the clock?|	square|✓|  | |		
+|6|	Do you have any specific dimensions for the clock?|	12*12 inch|  |  |✓|
+|7|	Do you want it to be battery powered or to be plugged into wall outlet?	|wall outlet|  |✓|  |	
+|8|	Do you want a wall hanging or stand by clock?|	stand by|✓|  |  |		
+|9|	Do you need any other feature to mention the completion of hour?|	a led must blink along with alarm at completion of hour|  |✓|  |	
+|10|	Time should be in 12hr or 24 hr format	|12 hr|  |  |✓|
+|11|	which number system on the dial should be marked?|	simple numbers|  | |✓|
+|12|	Do you have any other request?|	it should show date|  |✓|  |	
+|13|	how should your clock look?|	Aesthetically pleasing|✓|  |  |		
+|14|	What should be the weight?|	it should less than 2 kgs|  |  |			✓|
+
