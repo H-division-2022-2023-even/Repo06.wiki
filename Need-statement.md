@@ -1,1 +1,0 @@
-A company in Hubli need a analog clock which display 12hr format time and also date. It should also produce alarm sound after every hour. 
