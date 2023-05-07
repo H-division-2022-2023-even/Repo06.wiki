@@ -30,19 +30,6 @@ A clock company in hubli needs analog clocks which shows minimum two countries t
 |03|	Clock should be aesthetically pleasing|
 |04|	Clock should be easy to use|
 Problem definition version 1.1 :-
-1.2 Basic Survey and requirements
-|Sl.No|	Observation from Surveys|	Requirements|
-|1.|	Weight of clock	|It should be easy to carry and transportable|
-|2.|	Cost|	Clock should be built with minimum budget|
-|3.|	Display|	Display time and Date|
-|4.|	Alarm|	Produce alarm sound after every hour|
-1.3 Identifying Client's Objectives
-|Sl.No	|Objectives|
-|01|	Clock should be clearly visible|
-|02|	Clock should be Stand by|
-|03|	Clock should be aesthetically pleasing|
-|04|	Clock should be easy to use|
-Problem definition version 1.1 :-
 Design a electro mechanical clock Design a for office purpose which is stand by and aesthetically pleasing.
 1.4 Identify constraints
 |Sl.No|	Constraints|
