@@ -1,4 +1,5 @@
- Need statement
+ Need statement:
+A clock company in hubli needs analog clocks which shows minimum two countries timings and provides alarm sound after every hour or predefines intervals.
 
  1.1  Question and Answers                                                                                                                                                                                                                                                                                                                                                                                                                     
 	|SR.NO|Questions	|Answers	|Objective	|Function	|Constraint|
