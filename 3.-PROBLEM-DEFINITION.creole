@@ -1,4 +1,6 @@
-                                                                                                                                                                                                                                                                                                                                                                                                                        A company in Hubli needs analogue clock which shows 12 hr format time and date. It must also provide alarm sound after every hour or predefines intervals. It should be aesthetically pleasing  stand by clock which is not weighing more than 2kgs and fit in the area of 12*12 inches. it should not cost more than 5k.
+ Need statement
+
+ 1.1  Question and Answers                                                                                                                                                                                                                                                                                                                                                                                                                     
 	|SR.NO|Questions	|Answers	|Objective	|Function	|Constraint|
 |1|What is the purpose of the electro-mechanical clock?|	Office purpose| ✓|   |  |		
 |2|Do you have a specific budget for the project?|	less than 5k|  |   |✓|
