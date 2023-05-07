@@ -16,5 +16,19 @@ A clock company in hubli needs analog clocks which shows minimum two countries t
 |11|	which number system on the dial should be marked?|	simple numbers|  | |✓|
 |12|	Do you have any other request?|	it should show date|  |✓|  |	
 |13|	how should your clock look?|	Aesthetically pleasing|✓|  |  |		
-|14|	What should be the weight?|	it should less than 2 kgs|  |  |			✓|
+|14|	What should be the weight?|	it should less than 2 kgs|  |  |✓|
+ 1.2 Basic Survey and requirements
+|Sl.No|	Observation from Surveys|	Requirements|
+|1.|	Weight of clock	|It should be easy to carry and transportable|
+|2.|	Cost|	Clock should be built with minimum budget|
+|3.|	Display|	Display time and Date|
+|4.|	Alarm|	Produce alarm sound after every hour|
+1.3 Identifying Client's Objectives
+|Sl.No	|Objectives|
+|01|	Clock should be clearly visible|
+|02|	Clock should be Stand by|
+|03|	Clock should be aesthetically pleasing|
+|04|	Clock should be easy to use|
+Problem definition version 1.1 :-
+Design a electro mechanical clock
 
