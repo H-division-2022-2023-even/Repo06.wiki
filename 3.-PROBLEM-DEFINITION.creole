@@ -30,8 +30,37 @@ A clock company in hubli needs analog clocks which shows minimum two countries t
 |03|	Clock should be aesthetically pleasing|
 |04|	Clock should be easy to use|
 Problem definition version 1.1 :-
-ELECTRO MECHANICAL INTERNATIONAL CLOCK                                                                                                                                                                                                                                                              Design a electro mechanical international clock for office purpose which is stand by and aesthetically pleasing. It should fit in the area of 12*8 inches and display time in 12 hour format with simple numbers. It must  not weigh more than 2kgs and cost must be less than 5k.Along with the time it must display date and produce alarm sound after every hour. It should also indicate the completion of hour by any type of indicator.                                                                                                                                                                                                                                                                                                                                                                                                               			
-			
+1.2 Basic Survey and requirements
+|Sl.No|	Observation from Surveys|	Requirements|
+|1.|	Weight of clock	|It should be easy to carry and transportable|
+|2.|	Cost|	Clock should be built with minimum budget|
+|3.|	Display|	Display time and Date|
+|4.|	Alarm|	Produce alarm sound after every hour|
+1.3 Identifying Client's Objectives
+|Sl.No	|Objectives|
+|01|	Clock should be clearly visible|
+|02|	Clock should be Stand by|
+|03|	Clock should be aesthetically pleasing|
+|04|	Clock should be easy to use|
+Problem definition version 1.1 :-
+Design a electro mechanical clock Design a for office purpose which is stand by and aesthetically pleasing.
+1.4 Identify constraints
+|Sl.No|	Constraints|
+|01|	Clock should be 12*8 inches in area|
+|02|	Should weigh less than 2kgs|
+|03|	It should display 12 hr format time|
+|04|	It should cost less than 5k|
+Problem definition version 1.2 :-
+Design a electro mechanical clock Design a for office purpose which is stand by and aesthetically pleasing. It should fit in the area of 12*8 inches and display time in 12 hour format with simple numbers. It must  not weigh more than 2kgs and cost must be less than 5k.
+1.5 Establish Functions
+|Sl.No|	Functions|
+|01|	Cap the Bottle.|
+|02|	Capping is done clean and tightly to ensure safety.|
+|03|	indicate that process has been completed to the user|
+|04|	Detect the level of liquid in the bottle|
+Problem definition version 1.3 :-
+Design a electro mechanical clock Design a for office purpose which is stand by and aesthetically pleasing. It should fit in the area of 12*8 inches and display time in 12 hour format with simple numbers. It must  not weigh more than 2kgs and cost must be less than 5k.Along with the time it must display date and produce alarm sound after every hour. It should also indicate the completion of hour by any type of indicator.   
+
 			
 			
 			
