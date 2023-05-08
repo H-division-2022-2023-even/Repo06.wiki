@@ -41,10 +41,10 @@ Problem definition version 1.2 :-
 Design a electro mechanical clock Design a for office purpose which is stand by and aesthetically pleasing. It should fit in the area of 12*8 inches and display time in 12 hour format with simple numbers. It must  not weigh more than 2kgs and cost must be less than 5k.
 1.5 Establish Functions
 |Sl.No|	Functions|
-|01|	Cap the Bottle.|
-|02|	Capping is done clean and tightly to ensure safety.|
-|03|	indicate that process has been completed to the user|
-|04|	Detect the level of liquid in the bottle|
+|01|	Display Time.|
+|02|	Display Date.|
+|03|	Produce alarm sound after every hour|
+|04|	Indicate the completion of hour|
 Problem definition version 1.3 :-
 Design a electro mechanical clock Design a for office purpose which is stand by and aesthetically pleasing. It should fit in the area of 12*8 inches and display time in 12 hour format with simple numbers. It must  not weigh more than 2kgs and cost must be less than 5k.Along with the time it must display date and produce alarm sound after every hour. It should also indicate the completion of hour by any type of indicator.   
 
